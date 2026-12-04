@@ -1,0 +1,7 @@
+cat << 'EOF' > .dockerignore
+.venv/
+.git/
+__pycache__/
+.pytest_cache/
+EOF
+

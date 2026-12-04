@@ -1,0 +1,9 @@
+services:
+  default:
+    build: .
+    init: true
+    network_mode: none
+    cpus: 2.0
+    mem_limit: 2g
+    command: tail -f /dev/null
+
